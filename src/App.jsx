@@ -10,6 +10,16 @@ function App() {
   const [search, setSearch] = useState('')
   const [loading, setLoading] =  useState(false)
 
+
+  const fetchMovieData = async () => {
+    try{
+
+      await  fetch (`https://omdbapi.com/?s=${searchMovie}&apikey=a1de9591`)
+    }
+    catch(error) {
+
+    }
+  }
   return (
     <div className=''>
       <Navbar />
