@@ -14,7 +14,7 @@ function App() {
   const fetchMovieData = async () => {
     try{
 
-      await  fetch (`https://omdbapi.com/?s=${searchMovie}&apikey=a1de9591`)
+       const res =   await  fetch (`https://omdbapi.com/?s=${searchMovie}&apikey=4743b145`)
     }
     catch(error) {
 
