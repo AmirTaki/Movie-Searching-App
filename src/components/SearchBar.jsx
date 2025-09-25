@@ -1,8 +1,11 @@
 const SearchBar = () => {
     return (
-        <>
-        SearchBar
-        </>
+        <div className="main">
+            <input type="text" 
+                placeholder=""
+                className=""
+            />
+        </div>
     )
 }
 
