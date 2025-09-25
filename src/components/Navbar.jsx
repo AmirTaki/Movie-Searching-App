@@ -7,10 +7,10 @@ const Navbar = () => {
             </div>
             <div className="right">
                 <ul>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                    <li>Servieces</li>
                 </ul>
             </div>
         </div>
