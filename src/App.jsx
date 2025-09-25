@@ -9,8 +9,10 @@ function App() {
   return (
     <div className=''>
       <Navbar />
-      <SearchBar />
-      <MovieCard />
+      <div className="bg">
+        <SearchBar />
+        <MovieCard />
+      </div>
     </div>
   )
 }
