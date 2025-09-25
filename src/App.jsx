@@ -28,8 +28,8 @@ function App() {
     <div className=''>
       <Navbar />
       <div className="bg">
-        <SearchBar />
-        <MovieCard />
+        <SearchBar searchMovie = {searchMovie} setSearcMovie = {setSearcMovie} fetchMovieData = {fetchMovieData}/>
+        <MovieCard allMovieData = {allMovieData} loading = {loading}/>
       </div>
     </div>
   )
