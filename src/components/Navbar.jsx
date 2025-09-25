@@ -6,7 +6,7 @@ const Navbar = () => {
                 <h2>MovieMasala</h2>
             </div>
             <div className="right">
-                <ul>
+                <ul className="flex  space-x-4">
                     <li>Home</li>
                     <li>About</li>
                     <li>Contact</li>
