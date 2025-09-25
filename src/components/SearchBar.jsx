@@ -1,4 +1,4 @@
-const SearchBar = () => {
+const SearchBar = ({searchMovie, setSearcMovie, fetchMovieData}) => {
     return (
         <div className="main flex justify-center  py-5 px-4">
             <input type="text" 
