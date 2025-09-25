@@ -6,19 +6,22 @@ import Navbar from './components/Navbar'
 import SearchBar from './components/SearchBar'
 
 function App() {
-  const [allMovieData ,setallMovieData] = useState([])
-  const [search, setSearch] = useState('')
+  const [allMovieData ,setAllMovieData] = useState([])
+  const [searchMovie, setSearcMovie] = useState('')
   const [loading, setLoading] =  useState(false)
 
 
   const fetchMovieData = async () => {
     try{
-
-       const res =   await  fetch (`https://omdbapi.com/?s=${searchMovie}&apikey=4743b145`)
-       const data = await res.json()
+      setLoading(true)
+      const res =   await  fetch (`https://omdbapi.com/?s=${searchMovie}&apikey=4743b145`);
+      const data = await res.json();
+      setAllMovieData(data)
+      setLoading(false)
     }
     catch(error) {
-
+      window.alert(error)
+      setLoading(false)
     }
   }
   return (
