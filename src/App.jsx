@@ -7,10 +7,10 @@ import SearchBar from './components/SearchBar'
 function App() {
 
   return (
-    <div>
+    <div className=''>
       <Navbar />
-      <MovieCard />
       <SearchBar />
+      <MovieCard />
     </div>
   )
 }
