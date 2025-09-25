@@ -3,7 +3,7 @@ const Navbar = () => {
         <div className="main flex justify-between  items-center px-4 bg-[#40407a]  py-4">
             <div className="left flex items-center space-x-3">
                 <img className="w-10" src="https://movie-app-88kamal.vercel.app/clipart3105859.png" alt="img" />
-                <h2>MovieMasala</h2>
+                <h2 className="font-bold text-2xl text-white">MovieMasala</h2>
             </div>
             <div className="right">
                 <ul className="flex  space-x-4">
