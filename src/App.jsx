@@ -15,6 +15,7 @@ function App() {
     try{
 
        const res =   await  fetch (`https://omdbapi.com/?s=${searchMovie}&apikey=4743b145`)
+       const data = await res.json()
     }
     catch(error) {
 
