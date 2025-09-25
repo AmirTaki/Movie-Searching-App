@@ -17,6 +17,7 @@ function App() {
       const res =   await  fetch (`https://omdbapi.com/?s=${searchMovie}&apikey=4743b145`);
       const data = await res.json();
       setAllMovieData(data)
+      console.log(data)
       setLoading(false)
     }
     catch(error) {
