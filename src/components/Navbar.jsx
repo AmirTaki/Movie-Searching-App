@@ -1,8 +1,8 @@
 const Navbar = () => {
     return(
-        <div className="main">
+        <div className="main flex justify-between">
             <div className="left">
-                <img src="https://movie-app-88kamal.vercel.app/clipart3105859.png" alt="img" />
+                <img className="w-10" src="https://movie-app-88kamal.vercel.app/clipart3105859.png" alt="img" />
                 <h2>MovieMasala</h2>
             </div>
             <div className="right">
